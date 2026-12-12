@@ -1,5 +1,5 @@
 pkgname=dotlinker
-pkgver=0.3.1.tc
+pkgver=0.3.1
 pkgrel=2
 pkgdesc='Symlink manager for modular dotfiles'
 arch=('x86_64')
