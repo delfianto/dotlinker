@@ -4,6 +4,7 @@ pkgbase = dotlinker
 	pkgrel = 2
 	url = https://github.com/delfianto/dotlinker
 	arch = x86_64
+	groups = tc
 	license = MIT
 	depends = glibc
 	depends = libgcc

@@ -5,6 +5,7 @@ pkgdesc='Symlink manager for modular dotfiles'
 arch=('x86_64')
 url='https://github.com/delfianto/dotlinker'
 license=('MIT')
+groups=('tc')
 depends=('glibc' 'libgcc')
 provides=("dotlinker-bin=$pkgver-$pkgrel")
 conflicts=('dotlinker-bin')
