@@ -62,7 +62,7 @@ makepkg -si
 
 ### Build from source
 
-Source builds require Rust 1.100.0 or later.
+Source builds require Rust 1.100.1 or later.
 
 You need a recent Rust toolchain. Edition is `2024`. If `cargo` refuses to talk to you,
 that is a you problem.
