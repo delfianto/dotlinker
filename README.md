@@ -55,7 +55,7 @@ previous package, answer `y`. You can also build the package from the
 checksum-verified release archive with `makepkg -si`:
 
 ```sh
-git clone --branch arch-v0.3.1-2 https://github.com/delfianto/dotlinker.git
+git clone --branch arch-v0.3.1.tc-2 https://github.com/delfianto/dotlinker.git
 cd dotlinker/arch
 makepkg -si
 ```
