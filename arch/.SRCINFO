@@ -1,6 +1,6 @@
 pkgbase = dotlinker
 	pkgdesc = Symlink manager for modular dotfiles
-	pkgver = 0.3.1
+	pkgver = 0.3.2
 	pkgrel = 1
 	url = https://github.com/delfianto/dotlinker
 	arch = x86_64
@@ -11,7 +11,7 @@ pkgbase = dotlinker
 	depends = libgcc
 	options = !strip
 	options = !debug
-	source = https://github.com/delfianto/dotlinker/releases/download/v0.3.1/dotlinker-0.3.1.tar.gz
-	sha256sums = bf32a42238a5f5e71b16784ca7f13f4f6dcb37dc8552b51641c413ce53538c12
+	source = https://github.com/delfianto/dotlinker/releases/download/v0.3.2/dotlinker-0.3.2.tar.gz
+	sha256sums = c93fc871ca1c218affe2235463f1c949ba14ad4989751a45f6b888dc1b3e4488
 
 pkgname = dotlinker
